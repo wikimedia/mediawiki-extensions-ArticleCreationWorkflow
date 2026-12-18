@@ -1,8 +1,11 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
-	"acw-desc": "نویں ورتݨ آلے کیتے نواں ورقہ بݨاوݨ دے تجربے کیتے کسٹومائز کرو"
+	"acw-desc": "نویں ورتݨ آلے کیتے نواں ورقہ بݨاوݨ دے تجربے کیتے کسٹومائز کرو",
+	"action-createpagemainns": "مرکزی نام جاہ وچ ورقے بݨاؤ",
+	"right-createpagemainns": "مرکزی نام جاہ وچ ورقے بݨاؤ"
 }
